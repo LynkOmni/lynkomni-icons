@@ -473,6 +473,12 @@
       "source": "src/products/lynkomni-product-bet.svg"
     },
     {
+      "id": "product-check",
+      "group": "products",
+      "accessibleName": "Check",
+      "source": "src/products/lynkomni-product-check.svg"
+    },
+    {
       "id": "ui-pay-card",
       "group": "ui",
       "accessibleName": "Card payment",
