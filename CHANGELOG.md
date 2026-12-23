@@ -1,3 +1,10 @@
+# [1.14.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.13.0...v1.14.0) (2026-12-23)
+
+
+### Features
+
+* add the LynkCheck product mark ([#14](https://github.com/LynkOmni/lynkomni-icons/issues/14)) ([31de9fb](https://github.com/LynkOmni/lynkomni-icons/commit/31de9fbaaff861f771ec5665e7c17b93c28cb351))
+
 # [1.13.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.12.0...v1.13.0) (2026-11-26)
 
 
