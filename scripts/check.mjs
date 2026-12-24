@@ -12,6 +12,7 @@ import { ROOT, loadConfig, loadAsset, THEME_VARIANTS, ALL_VARIANTS } from './bui
 import { parseSvg, walk, viewBoxOf } from './lib/svg.mjs';
 import { contrast } from './lib/color.mjs';
 import { checkIcons } from './icons.mjs';
+import { checkPictures, loadPictures } from './pictures.mjs';
 
 export const MIN_CONTRAST = 3; // WCAG 2.2 AA, non-text contrast for graphical objects
 
@@ -143,6 +144,7 @@ export function sourceGates(root = ROOT) {
 
   problems.push(...checkNaming(root));
   problems.push(...checkIcons(root).map((m) => `icons: ${m}`));
+  problems.push(...checkPictures(root).map((m) => `pictures: ${m}`));
 
   for (const f of ['README.md', 'LICENSE', 'SECURITY.md', 'CHANGELOG.md', '.github/CODEOWNERS', '.github/workflows/ci.yml', '.github/workflows/release.yml', 'brand/usage-rules.md']) {
     if (!existsSync(join(root, f))) add('repo', `missing ${f}`);
@@ -191,6 +193,11 @@ export function distGates(root = ROOT, { rasters = false } = {}) {
     }
   }
   if (!brand.icons || Object.keys(brand.icons).length === 0) add('dist', 'brand.json has no icons');
+  const pics = brand.pictures;
+  if (!pics) add('dist', 'brand.json has no profile pictures');
+  else for (const rel of [pics.assistant.svg, pics.assistant.small, ...Object.values(pics.support.variants), ...Object.values(pics.support.small)]) {
+    if (!existsSync(join(dist, rel))) add('pictures', `missing dist/${rel}`);
+  }
 
   const fav = join(dist, 'web/favicon.svg');
   if (!existsSync(fav)) add('dist', 'web/favicon.svg missing');
@@ -216,6 +223,10 @@ export function distGates(root = ROOT, { rasters = false } = {}) {
     for (const r of manifest.rasters || []) {
       const p = join(dist, r.out);
       if (!existsSync(p)) add('rasters', `missing dist/${r.out}`);
+      else if (!brand.rasters?.[r.out]) add('rasters', `${r.out} is not recorded in brand.json`);
+    }
+    for (const r of loadPictures(root).rasters || []) {
+      if (!existsSync(join(dist, r.out))) add('rasters', `missing dist/${r.out}`);
       else if (!brand.rasters?.[r.out]) add('rasters', `${r.out} is not recorded in brand.json`);
     }
   }

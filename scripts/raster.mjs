@@ -9,6 +9,7 @@ import { createRequire } from 'node:module';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, loadConfig } from './build.mjs';
+import { loadPictures } from './pictures.mjs';
 
 const require = createRequire(import.meta.url);
 const sha = (buf) => createHash('sha256').update(buf).digest('hex');
@@ -80,6 +81,15 @@ export async function raster(root = ROOT) {
     } else {
       data = await renderOne(sharp, svgPath, r);
     }
+    const out = join(dist, r.out);
+    mkdirSync(dirname(out), { recursive: true });
+    writeFileSync(out, data);
+    brand.rasters[r.out] = { sha256: sha(data), bytes: data.length };
+  }
+  // Profile pictures for email (LynkAssist and LynkSupport), from brand/pictures.v1.json.
+  const picSvg = { assistant: brand.pictures.assistant.svg, 'support-light': brand.pictures.support.variants.light, 'support-dark': brand.pictures.support.variants.dark };
+  for (const r of loadPictures(root).rasters || []) {
+    const data = await renderOne(sharp, join(dist, picSvg[r.picture]), { width: r.width, height: r.width });
     const out = join(dist, r.out);
     mkdirSync(dirname(out), { recursive: true });
     writeFileSync(out, data);
