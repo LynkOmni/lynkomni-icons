@@ -479,6 +479,12 @@
       "source": "src/products/lynkomni-product-check.svg"
     },
     {
+      "id": "product-map",
+      "group": "products",
+      "accessibleName": "Maps and directions",
+      "source": "src/products/lynkomni-product-map.svg"
+    },
+    {
       "id": "ui-pay-card",
       "group": "ui",
       "accessibleName": "Card payment",
@@ -591,6 +597,60 @@
       "group": "ui",
       "accessibleName": "Commission",
       "source": "src/ui/lynkomni-ui-commission.svg"
+    },
+    {
+      "id": "ui-locate",
+      "group": "ui",
+      "accessibleName": "Where I am",
+      "source": "src/ui/lynkomni-ui-locate.svg"
+    },
+    {
+      "id": "ui-layers",
+      "group": "ui",
+      "accessibleName": "Map style",
+      "source": "src/ui/lynkomni-ui-layers.svg"
+    },
+    {
+      "id": "ui-compass",
+      "group": "ui",
+      "accessibleName": "North up",
+      "source": "src/ui/lynkomni-ui-compass.svg"
+    },
+    {
+      "id": "ui-route",
+      "group": "ui",
+      "accessibleName": "Directions",
+      "source": "src/ui/lynkomni-ui-route.svg"
+    },
+    {
+      "id": "ui-go-straight",
+      "group": "ui",
+      "accessibleName": "Go straight on",
+      "source": "src/ui/lynkomni-ui-go-straight.svg"
+    },
+    {
+      "id": "ui-turn-left",
+      "group": "ui",
+      "accessibleName": "Turn left",
+      "source": "src/ui/lynkomni-ui-turn-left.svg"
+    },
+    {
+      "id": "ui-turn-right",
+      "group": "ui",
+      "accessibleName": "Turn right",
+      "source": "src/ui/lynkomni-ui-turn-right.svg"
+    },
+    {
+      "id": "ui-turn-round",
+      "group": "ui",
+      "accessibleName": "Turn round",
+      "source": "src/ui/lynkomni-ui-turn-round.svg"
+    },
+    {
+      "id": "ui-roundabout",
+      "group": "ui",
+      "accessibleName": "Roundabout",
+      "source": "src/ui/lynkomni-ui-roundabout.svg"
     },
     {
       "id": "lit-sell",
