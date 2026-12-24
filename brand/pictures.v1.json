@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "description": "Profile pictures (CHAT IDENTITY, owner approved 2026-12-24). Built by scripts/pictures.mjs from the locked emblem sources and the numbers below; nothing here redraws the emblem. Draft until the designer's sign-off.",
+  "viewBox": 100,
+  "smallAtOrBelowPx": 24,
+  "fullFromPx": 28,
+  "sizesPx": { "chat_list": 48, "chat_header": 44, "beside_message": 28 },
+  "assistant": {
+    "id": "assistant",
+    "accessibleName": "LynkAssist",
+    "name": "Neural Link",
+    "note": "The same picture in the light and dark themes. No face, no human figure, no name inside: LynkAssist is always written beside it. The owner's choice of this picture is the written approval the brand rule asks for, because it reuses parts of the locked emblem.",
+    "disc": { "from": "#9A74FF", "to": "#5E2FE0", "cx": 38, "cy": 30, "r": 80 },
+    "white": "#FFFFFF",
+    "soft": "#C4B5FD",
+    "hub": [758, 576],
+    "lowerDot": { "c": [1140.7, 958.3], "r": 161.5 },
+    "bar": 116,
+    "full": {
+      "place": { "tx": 8.215, "ty": 19.764, "scale": 0.05249 },
+      "spark": { "reach": 268, "control": 61.64 },
+      "nodes": [ { "c": [372, 792], "r": 78 }, { "c": [640, 1034], "r": 62 } ],
+      "nodeLine": 40,
+      "smallSparks": [ { "c": [20, 24], "reach": 5, "control": 1.2 }, { "c": [27, 15], "reach": 2.6, "control": 0.6 } ]
+    },
+    "small": {
+      "place": { "tx": -4.119, "ty": 15.209, "scale": 0.0604 },
+      "spark": { "reach": 290, "control": 66.7 }
+    },
+    "sizeBudgetBytes": 3600
+  },
+  "support": {
+    "id": "support",
+    "accessibleName": "LynkSupport",
+    "note": "The LynkOmni emblem on a disc, each theme with its own emblem. The emblem fills 80% of the circle, centred by its smallest enclosing circle.",
+    "discs": { "light": "#EFE9FF", "dark": "#261D45" },
+    "enclosingCircle": { "c": [722.9, 606.9], "r": 707.4 },
+    "radiusOnDisc": 40,
+    "place": { "tx": 9.122, "ty": 15.684, "scale": 0.05655 },
+    "clearSpaceException": "Owner, 2026-12-24: in the LynkSupport profile picture only, the emblem has less clear space than a quarter of its height, so that it fits its circle. Nowhere else.",
+    "minAccentContrast": 3,
+    "sizeBudgetBytes": 6200
+  },
+  "rasters": [
+    { "out": "email/picture-assistant.png", "picture": "assistant", "width": 96 },
+    { "out": "email/picture-assistant@2x.png", "picture": "assistant", "width": 192 },
+    { "out": "email/picture-support-light.png", "picture": "support-light", "width": 96 },
+    { "out": "email/picture-support-light@2x.png", "picture": "support-light", "width": 192 },
+    { "out": "email/picture-support-dark.png", "picture": "support-dark", "width": 96 },
+    { "out": "email/picture-support-dark@2x.png", "picture": "support-dark", "width": 192 }
+  ]
+}

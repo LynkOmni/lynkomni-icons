@@ -56,5 +56,9 @@ review). `docs/contributing.md` explains how a change becomes a release.
 
 ## Status
 
+Profile pictures (owner, 2026-12-24): the LynkAssist picture (Neural Link) with its small-size version and the two
+LynkSupport pictures (light and dark) are built by `scripts/pictures.mjs` from the locked emblem and
+`brand/pictures.v1.json`; they appear in `brand.json` under `pictures`, as SVG and as email images.
+
 Phase A is complete: manifest, build, gates, CI and release. Product marks, status icons and the core UI
 icon set (phase C) will be added under `src/products/`, `src/states/` and `src/ui/`.

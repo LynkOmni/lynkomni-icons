@@ -79,6 +79,26 @@ This is the final LynkOmni emblem. Do not redraw it; any change needs the owner'
   so they stay visible. It is never used at 32 px or more.
 - The numbers live in `brand/manifest.v1.json` "geometry"; `tests/geometry.test.mjs` fails if the artwork drifts.
 
+## Profile pictures: LynkAssist and LynkSupport (owner, 2026-12-24)
+
+Two pictures, and only these two, are what a customer sees in a chat. Agents never have their own photo.
+Both are **draft** until the designer's sign-off. They are built by `scripts/pictures.mjs` from the locked emblem
+sources and the numbers in `brand/pictures.v1.json`; nothing redraws the emblem.
+
+- **LynkAssist ("Neural Link")**: on a violet disc, in white, the emblem's own arc, its 45 degree bar and lower dot,
+  with the centre dot turned into a four-point spark that grows two small nodes. The same picture in light and dark.
+  No face, no human figure, no name inside: "LynkAssist" is always written beside it. The owner's choice of this
+  picture is the written approval the locked-emblem rule asks for; the emblem itself is unchanged.
+- **Small-size LynkAssist picture**: at 24 px and below. Only the arc, spark, bar and dot, a little larger. The full
+  picture is used at 28 px and above.
+- **LynkSupport**: the LynkOmni emblem on a disc, each theme its own: the light emblem on `#EFE9FF`, the dark emblem
+  on `#261D45` (violet on that disc measures 3.25 : 1; measured). The emblem fills 80% of the circle and is centred by
+  its smallest enclosing circle. Beside a message (28 px) the small-size emblem is used inside the disc.
+- **Approved exception (owner, 2026-12-24)**: in the LynkSupport profile picture only, the emblem has less clear space
+  than a quarter of its height, so that it fits its circle. The clear-space rule holds everywhere else.
+- **One size for both**: chat list 48 px, chat header 44 px, beside a message 28 px. LynkAssist and LynkSupport are
+  always the same circle size in the same place.
+
 ## Offline and security
 
 - Bundle the files with the app. Never load a logo from a web address at run time.
