@@ -485,6 +485,12 @@
       "source": "src/products/lynkomni-product-map.svg"
     },
     {
+      "id": "product-medix",
+      "group": "products",
+      "accessibleName": "Health",
+      "source": "src/products/lynkomni-product-medix.svg"
+    },
+    {
       "id": "ui-pay-card",
       "group": "ui",
       "accessibleName": "Card payment",
