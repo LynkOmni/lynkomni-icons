@@ -1,3 +1,10 @@
+# [1.15.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.14.0...v1.15.0) (2026-12-24)
+
+
+### Features
+
+* add the LynkMap product mark and the map and navigation icons ([#15](https://github.com/LynkOmni/lynkomni-icons/issues/15)) ([3cb156d](https://github.com/LynkOmni/lynkomni-icons/commit/3cb156d9775a42635b6342f18bbf7d83eb902f76))
+
 # [1.14.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.13.0...v1.14.0) (2026-12-23)
 
 
