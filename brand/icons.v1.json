@@ -653,6 +653,24 @@
       "source": "src/ui/lynkomni-ui-roundabout.svg"
     },
     {
+      "id": "ui-user-plus",
+      "group": "ui",
+      "accessibleName": "Joined",
+      "source": "src/ui/lynkomni-ui-user-plus.svg"
+    },
+    {
+      "id": "ui-transfer",
+      "group": "ui",
+      "accessibleName": "Passed on",
+      "source": "src/ui/lynkomni-ui-transfer.svg"
+    },
+    {
+      "id": "ui-clock",
+      "group": "ui",
+      "accessibleName": "Waiting",
+      "source": "src/ui/lynkomni-ui-clock.svg"
+    },
+    {
       "id": "lit-sell",
       "group": "lowlit",
       "accessibleName": "Sell",
