@@ -671,6 +671,216 @@
       "source": "src/ui/lynkomni-ui-clock.svg"
     },
     {
+      "id": "ui-camera",
+      "group": "ui",
+      "accessibleName": "Camera",
+      "source": "src/ui/lynkomni-ui-camera.svg"
+    },
+    {
+      "id": "ui-photos",
+      "group": "ui",
+      "accessibleName": "Photos and videos",
+      "source": "src/ui/lynkomni-ui-photos.svg"
+    },
+    {
+      "id": "ui-emoji",
+      "group": "ui",
+      "accessibleName": "Emoji",
+      "source": "src/ui/lynkomni-ui-emoji.svg"
+    },
+    {
+      "id": "ui-sticker",
+      "group": "ui",
+      "accessibleName": "Stickers",
+      "source": "src/ui/lynkomni-ui-sticker.svg"
+    },
+    {
+      "id": "ui-send",
+      "group": "ui",
+      "accessibleName": "Send",
+      "source": "src/ui/lynkomni-ui-send.svg"
+    },
+    {
+      "id": "ui-thumb",
+      "group": "ui",
+      "accessibleName": "Quick reaction",
+      "source": "src/ui/lynkomni-ui-thumb.svg"
+    },
+    {
+      "id": "ui-scan-page",
+      "group": "ui",
+      "accessibleName": "Scan a document",
+      "source": "src/ui/lynkomni-ui-scan-page.svg"
+    },
+    {
+      "id": "ui-cloud",
+      "group": "ui",
+      "accessibleName": "Other clouds",
+      "source": "src/ui/lynkomni-ui-cloud.svg"
+    },
+    {
+      "id": "ui-voice",
+      "group": "ui",
+      "accessibleName": "Voice message",
+      "source": "src/ui/lynkomni-ui-voice.svg"
+    },
+    {
+      "id": "ui-video-note",
+      "group": "ui",
+      "accessibleName": "Video note",
+      "source": "src/ui/lynkomni-ui-video-note.svg"
+    },
+    {
+      "id": "ui-record-screen",
+      "group": "ui",
+      "accessibleName": "Record my screen",
+      "source": "src/ui/lynkomni-ui-record-screen.svg"
+    },
+    {
+      "id": "ui-show-screen",
+      "group": "ui",
+      "accessibleName": "Show my screen",
+      "source": "src/ui/lynkomni-ui-show-screen.svg"
+    },
+    {
+      "id": "ui-contact",
+      "group": "ui",
+      "accessibleName": "Contact card",
+      "source": "src/ui/lynkomni-ui-contact.svg"
+    },
+    {
+      "id": "ui-place",
+      "group": "ui",
+      "accessibleName": "Place",
+      "source": "src/ui/lynkomni-ui-place.svg"
+    },
+    {
+      "id": "ui-place-live",
+      "group": "ui",
+      "accessibleName": "My place for a set time",
+      "source": "src/ui/lynkomni-ui-place-live.svg"
+    },
+    {
+      "id": "ui-question",
+      "group": "ui",
+      "accessibleName": "Quick question",
+      "source": "src/ui/lynkomni-ui-question.svg"
+    },
+    {
+      "id": "ui-form",
+      "group": "ui",
+      "accessibleName": "Small form",
+      "source": "src/ui/lynkomni-ui-form.svg"
+    },
+    {
+      "id": "ui-checklist",
+      "group": "ui",
+      "accessibleName": "Checklist",
+      "source": "src/ui/lynkomni-ui-checklist.svg"
+    },
+    {
+      "id": "ui-calendar",
+      "group": "ui",
+      "accessibleName": "Calendar",
+      "source": "src/ui/lynkomni-ui-calendar.svg"
+    },
+    {
+      "id": "ui-quick-files",
+      "group": "ui",
+      "accessibleName": "Quick files",
+      "source": "src/ui/lynkomni-ui-quick-files.svg"
+    },
+    {
+      "id": "ui-this-screen",
+      "group": "ui",
+      "accessibleName": "What I am looking at",
+      "source": "src/ui/lynkomni-ui-this-screen.svg"
+    },
+    {
+      "id": "ui-device",
+      "group": "ui",
+      "accessibleName": "Device details",
+      "source": "src/ui/lynkomni-ui-device.svg"
+    },
+    {
+      "id": "ui-needed",
+      "group": "ui",
+      "accessibleName": "Documents needed",
+      "source": "src/ui/lynkomni-ui-needed.svg"
+    },
+    {
+      "id": "ui-link",
+      "group": "ui",
+      "accessibleName": "Link",
+      "source": "src/ui/lynkomni-ui-link.svg"
+    },
+    {
+      "id": "ui-draw",
+      "group": "ui",
+      "accessibleName": "Handwriting",
+      "source": "src/ui/lynkomni-ui-draw.svg"
+    },
+    {
+      "id": "ui-barcode",
+      "group": "ui",
+      "accessibleName": "Barcode",
+      "source": "src/ui/lynkomni-ui-barcode.svg"
+    },
+    {
+      "id": "ui-shield-ok",
+      "group": "ui",
+      "accessibleName": "Checked and safe",
+      "source": "src/ui/lynkomni-ui-shield-ok.svg"
+    },
+    {
+      "id": "ui-shield-stop",
+      "group": "ui",
+      "accessibleName": "Held or blocked",
+      "source": "src/ui/lynkomni-ui-shield-stop.svg"
+    },
+    {
+      "id": "ui-eye",
+      "group": "ui",
+      "accessibleName": "View only",
+      "source": "src/ui/lynkomni-ui-eye.svg"
+    },
+    {
+      "id": "ui-no-download",
+      "group": "ui",
+      "accessibleName": "No download",
+      "source": "src/ui/lynkomni-ui-no-download.svg"
+    },
+    {
+      "id": "ui-hourglass",
+      "group": "ui",
+      "accessibleName": "Ends soon",
+      "source": "src/ui/lynkomni-ui-hourglass.svg"
+    },
+    {
+      "id": "ui-signed",
+      "group": "ui",
+      "accessibleName": "Signed",
+      "source": "src/ui/lynkomni-ui-signed.svg"
+    },
+    {
+      "id": "ui-sealed",
+      "group": "ui",
+      "accessibleName": "Sealed",
+      "source": "src/ui/lynkomni-ui-sealed.svg"
+    },
+    {
+      "id": "ui-pin",
+      "group": "ui",
+      "accessibleName": "Kept on this device",
+      "source": "src/ui/lynkomni-ui-pin.svg"
+    },
+    {
+      "id": "ui-versions",
+      "group": "ui",
+      "accessibleName": "New version",
+      "source": "src/ui/lynkomni-ui-versions.svg"
+    },
+    {
       "id": "lit-sell",
       "group": "lowlit",
       "accessibleName": "Sell",
