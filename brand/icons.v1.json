@@ -317,6 +317,12 @@
       "source": "src/products/lynkomni-product-gate.svg"
     },
     {
+      "id": "product-station",
+      "group": "products",
+      "accessibleName": "Fuel and charging station",
+      "source": "src/products/lynkomni-product-station.svg"
+    },
+    {
       "id": "product-attend",
       "group": "products",
       "accessibleName": "Attendance",
