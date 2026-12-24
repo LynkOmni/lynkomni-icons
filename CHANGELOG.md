@@ -1,3 +1,10 @@
+# [1.16.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.15.0...v1.16.0) (2026-12-24)
+
+
+### Features
+
+* add the LynkAssist and LynkSupport profile pictures ([#16](https://github.com/LynkOmni/lynkomni-icons/issues/16)) ([ba0b4e6](https://github.com/LynkOmni/lynkomni-icons/commit/ba0b4e6f67e6dd7b55e463864bebdf7afeeb31e3))
+
 # [1.15.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.14.0...v1.15.0) (2026-12-24)
 
 
