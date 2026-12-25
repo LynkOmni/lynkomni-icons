@@ -741,6 +741,108 @@
       "group": "lowlit",
       "accessibleName": "Settings",
       "source": "src/lowlit/lynkomni-lit-settings.svg"
+    },
+    {
+      "id": "ui-hotel",
+      "group": "ui",
+      "accessibleName": "Hotel",
+      "source": "src/ui/lynkomni-ui-hotel.svg"
+    },
+    {
+      "id": "ui-apartment",
+      "group": "ui",
+      "accessibleName": "Home or apartment",
+      "source": "src/ui/lynkomni-ui-apartment.svg"
+    },
+    {
+      "id": "ui-plane",
+      "group": "ui",
+      "accessibleName": "Flight",
+      "source": "src/ui/lynkomni-ui-plane.svg"
+    },
+    {
+      "id": "ui-bus",
+      "group": "ui",
+      "accessibleName": "Bus or coach",
+      "source": "src/ui/lynkomni-ui-bus.svg"
+    },
+    {
+      "id": "ui-train",
+      "group": "ui",
+      "accessibleName": "Train",
+      "source": "src/ui/lynkomni-ui-train.svg"
+    },
+    {
+      "id": "ui-ferry",
+      "group": "ui",
+      "accessibleName": "Ferry",
+      "source": "src/ui/lynkomni-ui-ferry.svg"
+    },
+    {
+      "id": "ui-car",
+      "group": "ui",
+      "accessibleName": "Car",
+      "source": "src/ui/lynkomni-ui-car.svg"
+    },
+    {
+      "id": "ui-taxi",
+      "group": "ui",
+      "accessibleName": "Taxi",
+      "source": "src/ui/lynkomni-ui-taxi.svg"
+    },
+    {
+      "id": "ui-suitcase",
+      "group": "ui",
+      "accessibleName": "Transfer with luggage",
+      "source": "src/ui/lynkomni-ui-suitcase.svg"
+    },
+    {
+      "id": "ui-event",
+      "group": "ui",
+      "accessibleName": "Event",
+      "source": "src/ui/lynkomni-ui-event.svg"
+    },
+    {
+      "id": "ui-cinema",
+      "group": "ui",
+      "accessibleName": "Cinema",
+      "source": "src/ui/lynkomni-ui-cinema.svg"
+    },
+    {
+      "id": "ui-tour",
+      "group": "ui",
+      "accessibleName": "Tour or activity",
+      "source": "src/ui/lynkomni-ui-tour.svg"
+    },
+    {
+      "id": "ui-cutlery",
+      "group": "ui",
+      "accessibleName": "Restaurant table",
+      "source": "src/ui/lynkomni-ui-cutlery.svg"
+    },
+    {
+      "id": "ui-calendar",
+      "group": "ui",
+      "accessibleName": "Appointment",
+      "source": "src/ui/lynkomni-ui-calendar.svg"
+    },
+    {
+      "id": "ui-class",
+      "group": "ui",
+      "accessibleName": "Class or course",
+      "source": "src/ui/lynkomni-ui-class.svg"
+    },
+    {
+      "id": "ui-door",
+      "group": "ui",
+      "accessibleName": "Room or space",
+      "source": "src/ui/lynkomni-ui-door.svg"
+    },
+    {
+      "id": "ui-pin",
+      "group": "ui",
+      "accessibleName": "Place",
+      "source": "src/ui/lynkomni-ui-pin.svg"
     }
   ]
 }
