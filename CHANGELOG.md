@@ -1,3 +1,10 @@
+# [1.17.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.16.0...v1.17.0) (2026-12-25)
+
+
+### Features
+
+* add the LynkOmni eye, ui-eye and ui-eye-bar, for showing and hiding inside a field ([#21](https://github.com/LynkOmni/lynkomni-icons/issues/21)) ([4a7add8](https://github.com/LynkOmni/lynkomni-icons/commit/4a7add87d2c66e9390a220a0e2bde1dbc9dc7611))
+
 # [1.16.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.15.0...v1.16.0) (2026-12-24)
 
 
