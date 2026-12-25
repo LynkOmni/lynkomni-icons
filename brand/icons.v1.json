@@ -671,6 +671,18 @@
       "source": "src/ui/lynkomni-ui-clock.svg"
     },
     {
+      "id": "ui-eye",
+      "group": "ui",
+      "accessibleName": "Hidden now, tap to show",
+      "source": "src/ui/lynkomni-ui-eye.svg"
+    },
+    {
+      "id": "ui-eye-bar",
+      "group": "ui",
+      "accessibleName": "Showing now, tap to hide",
+      "source": "src/ui/lynkomni-ui-eye-bar.svg"
+    },
+    {
       "id": "lit-sell",
       "group": "lowlit",
       "accessibleName": "Sell",
