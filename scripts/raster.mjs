@@ -10,6 +10,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ROOT, loadConfig } from './build.mjs';
 import { loadPictures } from './pictures.mjs';
+import { loadLynkEmail, tileSvg } from './lynkemail.mjs';
 
 const require = createRequire(import.meta.url);
 const sha = (buf) => createHash('sha256').update(buf).digest('hex');
@@ -64,7 +65,7 @@ export async function raster(root = ROOT) {
   } catch {
     throw new Error('The "sharp" package is not installed. Run "npm install" first.');
   }
-  const { manifest } = loadConfig(root);
+  const { manifest, themes } = loadConfig(root);
   const dist = join(root, 'dist');
   const brandPath = join(dist, 'brand.json');
   const brand = JSON.parse(readFileSync(brandPath, 'utf8'));
@@ -94,6 +95,24 @@ export async function raster(root = ROOT) {
     mkdirSync(dirname(out), { recursive: true });
     writeFileSync(out, data);
     brand.rasters[r.out] = { sha256: sha(data), bytes: data.length };
+  }
+  // LynkEmail app icons, email pictures and share images, from brand/lynkemail.v1.json.
+  const app = loadLynkEmail(root);
+  for (const r of app.rasters) {
+    const draw = async (width, spec = r) => {
+      const svg = tileSvg(root, spec, app, themes);
+      const vbWidth = Number(/viewBox="0 0 ([\d.]+)/.exec(svg)[1]);
+      let img = sharp(Buffer.from(svg), { density: Math.min(2400, Math.max(72, (72 * width) / vbWidth)) }).resize({ width });
+      if (r.tile && !r.corner) img = img.flatten({ background: '#000000' }); // stores refuse see-through icons
+      return img.png({ compressionLevel: 9 }).toBuffer();
+    };
+    const data = r.type === 'ico'
+      ? makeIco(await Promise.all(r.sizes.map(async (size) => ({ size, data: await draw(size, { ...r, size: [size, size] }) }))))
+      : await draw(r.width ?? r.size[0]);
+    const rel = `${app.out}/${r.out}`;
+    mkdirSync(dirname(join(dist, rel)), { recursive: true });
+    writeFileSync(join(dist, rel), data);
+    brand.rasters[rel] = { sha256: sha(data), bytes: data.length };
   }
   // Ready-made icon list for each product's web app manifest.
   const snippet =

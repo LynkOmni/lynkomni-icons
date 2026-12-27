@@ -83,7 +83,7 @@ test('generated SVGs have no fixed size, an accessible name, and the same view b
       assert.equal(svg.attrs.width, undefined);
       assert.equal(svg.attrs.height, undefined);
       assert.equal(svg.attrs.role, 'img');
-      assert.equal(svg.attrs['aria-label'], 'LynkOmni');
+      assert.equal(svg.attrs['aria-label'], id.startsWith('lynkemail-') ? 'LynkEmail' : 'LynkOmni');
       boxes.add(viewBoxOf(svg).join(' '));
     }
     assert.equal(boxes.size, 1, `${id} view boxes`);

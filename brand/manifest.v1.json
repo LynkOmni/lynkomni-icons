@@ -45,6 +45,32 @@
       },
       "minWidthPx": 80,
       "sizeBudgetBytes": 12000
+    },
+    {
+      "id": "lynkemail-logo",
+      "component": "LynkEmailLogo",
+      "kind": "logo",
+      "accessibleName": "LynkEmail",
+      "exception": "Exception to \"product names are never drawn into images\" (owner, 2026-12-27). LynkEmail only; see brand/usage-rules.md.",
+      "sources": {
+        "light": "src/logos/lynkomni-lynkemail-logo-light.svg",
+        "dark": "src/logos/lynkomni-lynkemail-logo-dark.svg"
+      },
+      "minWidthPx": 96,
+      "sizeBudgetBytes": 12000
+    },
+    {
+      "id": "lynkemail-wordmark",
+      "component": "LynkEmailWordmark",
+      "kind": "wordmark",
+      "accessibleName": "LynkEmail",
+      "exception": "Exception to \"product names are never drawn into images\" (owner, 2026-12-27). LynkEmail only; see brand/usage-rules.md.",
+      "sources": {
+        "light": "src/logos/lynkomni-lynkemail-wordmark-light.svg",
+        "dark": "src/logos/lynkomni-lynkemail-wordmark-dark.svg"
+      },
+      "minWidthPx": 80,
+      "sizeBudgetBytes": 12000
     }
   ],
   "rasters": [
@@ -183,7 +209,7 @@
     }
   ],
   "geometry": {
-    "note": "The locked emblem construction (owner, 2026-11-20, final shape): gaps 72, centre gaps 180, bar 45\u00b0, the violet arc and the black bottom bar both 186 thick and mirror images about the bar, the lower dot level with the bottom bar and the arc's right side, a flat top level across the top gap. tests/geometry.test.mjs fails if the artwork drifts from it.",
+    "note": "The locked emblem construction (owner, 2026-11-20, final shape): gaps 72, centre gaps 180, bar 45°, the violet arc and the black bottom bar both 186 thick and mirror images about the bar, the lower dot level with the bottom bar and the arc's right side, a flat top level across the top gap. tests/geometry.test.mjs fails if the artwork drifts from it.",
     "units": "emblem source units (src/logos/lynkomni-emblem-light.svg)",
     "gap": 72,
     "hubGap": 180,

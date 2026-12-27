@@ -21,6 +21,7 @@
     "./email/*": "./dist/email/*",
     "./android/*": "./dist/android/*",
     "./ios/*": "./dist/ios/*",
+    "./lynkemail/*": "./dist/lynkemail/*",
     "./package.json": "./package.json",
     "./*": {
       "types": "./dist/react/*.d.ts",

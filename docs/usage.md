@@ -38,6 +38,12 @@ support (API 24+).
 Drag `ios/LynkOmniBrand.xcassets` into the Xcode project. Images are vector SVG; the `mono` ones render
 as templates so they take the tint colour.
 
+## LynkEmail
+
+- The logo and wordmark are ordinary assets: `LynkEmailLogoAuto`, `svg/lynkomni-lynkemail-logo-light.svg`, `lynkomni_lynkemail_logo_dark` on Android, and so on.
+- The emblem is LynkOmni's own.
+- `lynkemail/` holds what the apps need: `web/` (tab, home screen and alert icons, share images), `email/` (logo, wordmark, emblem, and `sender-logo.svg` for mail services that show a picture beside the sender's name), `android/res/` (launcher, themed icon, `ic_notification`, `ic_splash`), `ios/LynkEmail.xcassets` (app icon in light, dark and tinted, opening screen background) and `social/`.
+
 ## Code that needs ids or checksums
 
 ```js

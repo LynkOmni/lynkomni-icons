@@ -13,6 +13,7 @@ import { parseSvg, walk, viewBoxOf } from './lib/svg.mjs';
 import { contrast } from './lib/color.mjs';
 import { checkIcons } from './icons.mjs';
 import { checkPictures, loadPictures } from './pictures.mjs';
+import { checkLynkEmail, loadLynkEmail } from './lynkemail.mjs';
 
 export const MIN_CONTRAST = 3; // WCAG 2.2 AA, non-text contrast for graphical objects
 
@@ -145,6 +146,7 @@ export function sourceGates(root = ROOT) {
   problems.push(...checkNaming(root));
   problems.push(...checkIcons(root).map((m) => `icons: ${m}`));
   problems.push(...checkPictures(root).map((m) => `pictures: ${m}`));
+  problems.push(...checkLynkEmail(root, manifest, themes).map((m) => `lynkemail: ${m}`));
 
   for (const f of ['README.md', 'LICENSE', 'SECURITY.md', 'CHANGELOG.md', '.github/CODEOWNERS', '.github/workflows/ci.yml', '.github/workflows/release.yml', 'brand/usage-rules.md']) {
     if (!existsSync(join(root, f))) add('repo', `missing ${f}`);
@@ -228,6 +230,12 @@ export function distGates(root = ROOT, { rasters = false } = {}) {
     for (const r of loadPictures(root).rasters || []) {
       if (!existsSync(join(dist, r.out))) add('rasters', `missing dist/${r.out}`);
       else if (!brand.rasters?.[r.out]) add('rasters', `${r.out} is not recorded in brand.json`);
+    }
+    const app = loadLynkEmail(root);
+    for (const r of app.rasters) {
+      const rel = `${app.out}/${r.out}`;
+      if (!existsSync(join(dist, rel))) add('rasters', `missing dist/${rel}`);
+      else if (!brand.rasters?.[rel]) add('rasters', `${rel} is not recorded in brand.json`);
     }
   }
   return problems;
