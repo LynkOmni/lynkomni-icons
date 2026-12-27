@@ -19,7 +19,7 @@ automatically on every pull request.
 - Minimum width: emblem 24 px, wordmark 80 px, logo 96 px.
 - Clear space: keep at least a quarter of the asset's height free on every side.
 - Never stretch, rotate, recolour, outline, add shadows, or place on photos or busy patterns.
-- Never draw a product name inside the image. The name is always text beside the mark.
+- Never draw a product name inside the image. The name is always text beside the mark. LynkEmail is the one exception, below.
 
 ## Which asset to use where
 
@@ -98,6 +98,19 @@ sources and the numbers in `brand/pictures.v1.json`; nothing redraws the emblem.
   than a quarter of its height, so that it fits its circle. The clear-space rule holds everywhere else.
 - **One size for both**: chat list 48 px, chat header 44 px, beside a message 28 px. LynkAssist and LynkSupport are
   always the same circle size in the same place.
+
+## LynkEmail logo (owner, 2026-12-27)
+
+LynkEmail is the only product with its name drawn into a logo. The gates refuse it for any other product.
+
+- **Emblem**: the LynkOmni emblem, unchanged, at the same size and distance as in the LynkOmni logo.
+- **Word**: "Lynk" in ink and "Email" in violet. "Lynk" has the shapes of the LynkOmni wordmark, spaced so that its
+  letters do not touch. "Email" is Montserrat (SIL Open Font License) at the same weight: its straight strokes are as
+  thick as those of n and k, and the E is as heavy as the L.
+- **Themes**: light, dark, both high contrasts and mono, in the same colours as the LynkOmni logo.
+- **Where**: LynkEmail's own apps, sign-in, emails and share images. Everywhere else in LynkOmni, "LynkEmail" stays
+  text beside the emblem.
+- App icons, alerts and opening screens use the emblem alone. They are in `dist/lynkemail/`.
 
 ## Offline and security
 

@@ -17,6 +17,7 @@ from one manifest. Nobody edits generated files, and every product gets updates 
 | iOS asset catalogue | `dist/ios/LynkOmniBrand.xcassets/` | iOS apps |
 | Favicon and PWA icons | `dist/web/` | Browser tabs, install icons, share image |
 | Email images | `dist/email/` | Receipts, invoices, notifications (1x and 2x) |
+| LynkEmail apps | `dist/lynkemail/` | App and alert icons, opening screens, email pictures, share images |
 | Typed index | `dist/brand/` and `dist/brand.json` | Code that needs ids, sizes and checksums |
 
 Every asset (`emblem`, `logo`, `wordmark`) comes in five variants: `light`, `dark`, `contrast-light`,
@@ -40,7 +41,7 @@ Then `npm install @lynkomni/icons`. See `docs/usage.md` for React, Android, iOS,
 2. Light and dark files must have identical shapes; only colours differ.
 3. No text, images, scripts, fonts or external links inside an SVG.
 4. Products never fetch brand files from the internet at run time; they bundle them.
-5. Product names are never drawn into images. They are text beside the mark.
+5. Product names are never drawn into images. They are text beside the mark. LynkEmail is the one exception (`brand/usage-rules.md`).
 6. Names of repos, folders and files are lowercase, with hyphens, starting with `lynkomni`.
 
 ## Everyday commands

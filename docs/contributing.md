@@ -22,7 +22,7 @@
 - Light and dark files use the same shapes; only the colours differ.
 - Only `path` and `g` elements. Groups may carry only `translate(x y)`.
 - Use only the brand colours from `brand/themes.v1.json`.
-- Product names are never part of an image.
+- Product names are never part of an image. LynkEmail is the one exception, and the gates refuse any other.
 
 ## Naming
 

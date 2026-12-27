@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { parseSvg, viewBoxOf, drawTree, geometrySignature } from './lib/svg.mjs';
 import { addIconFiles } from './icons.mjs';
 import { addPictureFiles } from './pictures.mjs';
+import { addLynkEmailFiles } from './lynkemail.mjs';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -223,7 +224,7 @@ export function build({ root = ROOT, outDir = join(root, 'dist') } = {}) {
   for (const asset of manifest.assets) {
     const { tree, vb } = loadAsset(root, asset, themes);
     const lower = `lynkomni-${asset.id}`;
-    const snake = `lynkomni_${asset.id}`;
+    const snake = `lynkomni_${asset.id.replace(/-/g, '_')}`; // Android names cannot hold hyphens
     const entry = {
       kind: asset.kind,
       component: asset.component,
@@ -299,6 +300,7 @@ export function build({ root = ROOT, outDir = join(root, 'dist') } = {}) {
 
   core.icons = addIconFiles(root, files);   // product marks, status icons, core UI icons
   core.pictures = addPictureFiles(root, files);   // LynkAssist and LynkSupport profile pictures
+  core.lynkemail = addLynkEmailFiles(root, files, themes);   // LynkEmail app icons, alerts, opening screens
 
   // Checksums let the platform repo prove it holds exactly this release (brand.lock.json).
   const sums = {};
