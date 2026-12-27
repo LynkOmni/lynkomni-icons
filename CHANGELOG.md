@@ -1,3 +1,10 @@
+# [1.18.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.17.0...v1.18.0) (2026-12-27)
+
+
+### Features
+
+* add the LynkEmail logo and its app files ([#22](https://github.com/LynkOmni/lynkomni-icons/issues/22)) ([e9ba7a4](https://github.com/LynkOmni/lynkomni-icons/commit/e9ba7a45188feadfc3e1c5f24c61b1f437e67d07))
+
 # [1.17.0](https://github.com/LynkOmni/lynkomni-icons/compare/v1.16.0...v1.17.0) (2026-12-25)
 
 
