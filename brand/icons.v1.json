@@ -539,6 +539,12 @@
       "source": "src/ui/lynkomni-ui-copy.svg"
     },
     {
+      "id": "ui-copy-done",
+      "group": "ui",
+      "accessibleName": "Copied",
+      "source": "src/ui/lynkomni-ui-copy-done.svg"
+    },
+    {
       "id": "ui-theme",
       "group": "ui",
       "accessibleName": "Theme",
